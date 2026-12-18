@@ -1,8 +1,11 @@
 # SSED ESE Set B (AI316B) — Final Verification & Marking Audit
 
 **Project:** Online Food Ordering System ("Campus Eats")  
+**Student Name:** Ayush Patel  
+**University Roll Number:** 202401100400065  
 **Fork Repository:** https://github.com/Er-AyushPatel/SSED-ESE-Set-B  
 **Upstream Instructor Repository:** https://github.com/atindeRR/SSED-ESE-Set-B  
+**Pull Request URL:** https://github.com/atindeRR/SSED-ESE-Set-B/pull/49  
 **Cluster:** Minikube `v1.39.0` (profile `food-ordering`, Kubernetes `v1.37.0`)
 
 ---
@@ -67,9 +70,9 @@
 | Requirement | Status | Notes |
 |---|---|---|
 | Correct forked repository | PASS | `https://github.com/Er-AyushPatel/SSED-ESE-Set-B` forked from `https://github.com/atindeRR/SSED-ESE-Set-B` |
-| All implementation files committed | PENDING | Committing after final audit check |
-| Changes pushed | PENDING | Pushing to `origin/master` |
-| Valid Pull Request created | BLOCKED (User Details) | Waiting for verified Student Name and University Roll Number for PR description |
+| All implementation files committed | PASS | Meaningful commits on `master` (`4c70199`, `2133dbc`, `43caae2`, `79da04b`) |
+| Changes pushed | PASS | Pushed to `origin/master` (`Er-AyushPatel/SSED-ESE-Set-B`) |
+| Valid Pull Request created | PASS | Open PR `#49`: https://github.com/atindeRR/SSED-ESE-Set-B/pull/49 (`Er-AyushPatel:master` -> `atindeRR:master`) |
 | `README.md` completed | PASS | [README.md](README.md) |
 | Evidence saved | PASS | `screenshots/q1/` and `screenshots/q2/` |
 | No sensitive credentials committed | PASS | Secrets generated at runtime; placeholder templates only in Git |
