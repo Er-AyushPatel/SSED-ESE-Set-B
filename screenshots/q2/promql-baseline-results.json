@@ -1,0 +1,39 @@
+{
+  "query1_request_rate": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {},
+          "value": [
+            1797583964.368,
+            "0.5899544690744193"
+          ]
+        }
+      ]
+    }
+  },
+  "query2_p95_latency": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {},
+          "value": [
+            1797583964.443,
+            "0.04645930384854649"
+          ]
+        }
+      ]
+    }
+  },
+  "query3_5xx_rate": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": []
+    }
+  }
+}

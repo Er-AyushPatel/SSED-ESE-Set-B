@@ -1,0 +1,25 @@
+=== kubectl get nodes ===
+NAME            STATUS   ROLES           AGE   VERSION   INTERNAL-IP    EXTERNAL-IP   OS-IMAGE                         KERNEL-VERSION                             CONTAINER-RUNTIME
+food-ordering   Ready    control-plane   14m   v1.37.0   192.168.58.2   <none>        Debian GNU/Linux 12 (bookworm)   6.6.87.2-microsoft-standard-WSL2 (amd64)   containerd://2.3.4
+
+=== kubectl get pods -n food-ordering -o wide ===
+NAME                        READY   STATUS    RESTARTS   AGE   IP           NODE            NOMINATED NODE   READINESS GATES
+backend-784fd6dc6d-2n7zb    1/1     Running   0          13m   10.244.0.4   food-ordering   <none>           <none>
+frontend-5ddf5ff976-r4cqk   1/1     Running   0          13m   10.244.0.5   food-ordering   <none>           <none>
+mysql-76dc7dc6c8-jh4wk      1/1     Running   0          13m   10.244.0.3   food-ordering   <none>           <none>
+
+=== kubectl get svc -n food-ordering -o wide ===
+NAME       TYPE        CLUSTER-IP       EXTERNAL-IP   PORT(S)        AGE   SELECTOR
+backend    ClusterIP   10.109.131.190   <none>        8080/TCP       13m   app=backend
+frontend   NodePort    10.105.159.64    <none>        80:30080/TCP   13m   app=frontend
+mysql      ClusterIP   10.101.43.112    <none>        3306/TCP       13m   app=mysql
+
+=== kubectl get pvc -n food-ordering ===
+NAME        STATUS   VOLUME                                     CAPACITY   ACCESS MODES   STORAGECLASS   VOLUMEATTRIBUTESCLASS   AGE
+mysql-pvc   Bound    pvc-b98a8fcf-448e-436e-96c4-5f332efa3758   1Gi        RWO            standard       <unset>                 13m
+
+=== kubectl get endpoints -n food-ordering ===
+NAME       ENDPOINTS         AGE
+backend    10.244.0.4:8080   13m
+frontend   10.244.0.5:80     13m
+mysql      10.244.0.3:3306   13m

@@ -1,0 +1,259 @@
+{
+  "capturedPending": true,
+  "capturedFiring": true,
+  "timeline": [
+    {
+      "ts": "2026-12-18T08:56:23.677Z",
+      "state": "inactive",
+      "p95": "0.09669802487722005",
+      "rate": "0.30471197203299094",
+      "alerts": [
+        {
+          "labels": {
+            "alertname": "Food Ordering - High P95 Response Latency",
+            "grafana_folder": "Food Ordering",
+            "service": "food-ordering-backend",
+            "severity": "warning"
+          },
+          "annotations": {
+            "description": "P95 latency is 0.048948446199960964s while application API traffic rate is 0.3097642782774967 req/s (minimum traffic gate >= 0.1 req/s).",
+            "summary": "95th percentile HTTP response latency exceeded 1 second for 2 consecutive minutes"
+          },
+          "state": "Normal",
+          "activeAt": "2026-12-18T08:46:10Z",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-18T08:56:35.769Z",
+      "state": "pending",
+      "p95": "1.368030796126346",
+      "rate": "0.32481030208135186",
+      "alerts": [
+        {
+          "labels": {
+            "alertname": "Food Ordering - High P95 Response Latency",
+            "grafana_folder": "Food Ordering",
+            "service": "food-ordering-backend",
+            "severity": "warning"
+          },
+          "annotations": {
+            "description": "P95 latency is 1.3676408227214205s while application API traffic rate is 0.3263195296704994 req/s (minimum traffic gate >= 0.1 req/s).",
+            "summary": "95th percentile HTTP response latency exceeded 1 second for 2 consecutive minutes"
+          },
+          "state": "Pending",
+          "activeAt": "2026-12-18T08:56:30Z",
+          "value": "1e+00"
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-18T08:56:54.806Z",
+      "state": "pending",
+      "p95": "1.412542150755327",
+      "rate": "0.3699154315612815",
+      "alerts": [
+        {
+          "labels": {
+            "alertname": "Food Ordering - High P95 Response Latency",
+            "grafana_folder": "Food Ordering",
+            "service": "food-ordering-backend",
+            "severity": "warning"
+          },
+          "annotations": {
+            "description": "P95 latency is 1.4124747218461717s while application API traffic rate is 0.3707110778674626 req/s (minimum traffic gate >= 0.1 req/s).",
+            "summary": "95th percentile HTTP response latency exceeded 1 second for 2 consecutive minutes"
+          },
+          "state": "Pending",
+          "activeAt": "2026-12-18T08:56:30Z",
+          "value": "1e+00"
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-18T08:57:06.894Z",
+      "state": "pending",
+      "p95": "1.416369445353884",
+      "rate": "0.390190856249109",
+      "alerts": [
+        {
+          "labels": {
+            "alertname": "Food Ordering - High P95 Response Latency",
+            "grafana_folder": "Food Ordering",
+            "service": "food-ordering-backend",
+            "severity": "warning"
+          },
+          "annotations": {
+            "description": "P95 latency is 1.4124747218461717s while application API traffic rate is 0.3707110778674626 req/s (minimum traffic gate >= 0.1 req/s).",
+            "summary": "95th percentile HTTP response latency exceeded 1 second for 2 consecutive minutes"
+          },
+          "state": "Pending",
+          "activeAt": "2026-12-18T08:56:30Z",
+          "value": "1e+00"
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-18T08:57:18.977Z",
+      "state": "pending",
+      "p95": "1.4247615210545082",
+      "rate": "0.4453297338723319",
+      "alerts": [
+        {
+          "labels": {
+            "alertname": "Food Ordering - High P95 Response Latency",
+            "grafana_folder": "Food Ordering",
+            "service": "food-ordering-backend",
+            "severity": "warning"
+          },
+          "annotations": {
+            "description": "P95 latency is 1.4182568938547506s while application API traffic rate is 0.4112188928625166 req/s (minimum traffic gate >= 0.1 req/s).",
+            "summary": "95th percentile HTTP response latency exceeded 1 second for 2 consecutive minutes"
+          },
+          "state": "Pending",
+          "activeAt": "2026-12-18T08:56:30Z",
+          "value": "1e+00"
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-18T08:57:31.061Z",
+      "state": "pending",
+      "p95": "1.4232710677807692",
+      "rate": "0.5177680744205313",
+      "alerts": [
+        {
+          "labels": {
+            "alertname": "Food Ordering - High P95 Response Latency",
+            "grafana_folder": "Food Ordering",
+            "service": "food-ordering-backend",
+            "severity": "warning"
+          },
+          "annotations": {
+            "description": "P95 latency is 1.4232710677807692s while application API traffic rate is 0.5177680744205312 req/s (minimum traffic gate >= 0.1 req/s).",
+            "summary": "95th percentile HTTP response latency exceeded 1 second for 2 consecutive minutes"
+          },
+          "state": "Pending",
+          "activeAt": "2026-12-18T08:56:30Z",
+          "value": "1e+00"
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-18T08:57:43.156Z",
+      "state": "pending",
+      "p95": "1.4220531958512195",
+      "rate": "0.5902556048394056",
+      "alerts": [
+        {
+          "labels": {
+            "alertname": "Food Ordering - High P95 Response Latency",
+            "grafana_folder": "Food Ordering",
+            "service": "food-ordering-backend",
+            "severity": "warning"
+          },
+          "annotations": {
+            "description": "P95 latency is 1.4232710677807692s while application API traffic rate is 0.5177680744205312 req/s (minimum traffic gate >= 0.1 req/s).",
+            "summary": "95th percentile HTTP response latency exceeded 1 second for 2 consecutive minutes"
+          },
+          "state": "Pending",
+          "activeAt": "2026-12-18T08:56:30Z",
+          "value": "1e+00"
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-18T08:57:55.233Z",
+      "state": "pending",
+      "p95": "1.421111813765135",
+      "rate": "0.6627477105863591",
+      "alerts": [
+        {
+          "labels": {
+            "alertname": "Food Ordering - High P95 Response Latency",
+            "grafana_folder": "Food Ordering",
+            "service": "food-ordering-backend",
+            "severity": "warning"
+          },
+          "annotations": {
+            "description": "P95 latency is 1.421111813765135s while application API traffic rate is 0.6627477105863591 req/s (minimum traffic gate >= 0.1 req/s).",
+            "summary": "95th percentile HTTP response latency exceeded 1 second for 2 consecutive minutes"
+          },
+          "state": "Pending",
+          "activeAt": "2026-12-18T08:56:30Z",
+          "value": "1e+00"
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-18T08:58:07.277Z",
+      "state": "pending",
+      "p95": "1.4204492362648058",
+      "rate": "0.7351722995361167",
+      "alerts": [
+        {
+          "labels": {
+            "alertname": "Food Ordering - High P95 Response Latency",
+            "grafana_folder": "Food Ordering",
+            "service": "food-ordering-backend",
+            "severity": "warning"
+          },
+          "annotations": {
+            "description": "P95 latency is 1.421111813765135s while application API traffic rate is 0.6627477105863591 req/s (minimum traffic gate >= 0.1 req/s).",
+            "summary": "95th percentile HTTP response latency exceeded 1 second for 2 consecutive minutes"
+          },
+          "state": "Pending",
+          "activeAt": "2026-12-18T08:56:30Z",
+          "value": "1e+00"
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-18T08:58:19.395Z",
+      "state": "pending",
+      "p95": "1.419244233175",
+      "rate": "0.8803272746103259",
+      "alerts": [
+        {
+          "labels": {
+            "alertname": "Food Ordering - High P95 Response Latency",
+            "grafana_folder": "Food Ordering",
+            "service": "food-ordering-backend",
+            "severity": "warning"
+          },
+          "annotations": {
+            "description": "P95 latency is 1.419751578856608s while application API traffic rate is 0.807840889867811 req/s (minimum traffic gate >= 0.1 req/s).",
+            "summary": "95th percentile HTTP response latency exceeded 1 second for 2 consecutive minutes"
+          },
+          "state": "Pending",
+          "activeAt": "2026-12-18T08:56:30Z",
+          "value": "1e+00"
+        }
+      ]
+    },
+    {
+      "ts": "2026-12-18T08:58:31.459Z",
+      "state": "firing",
+      "p95": "1.4227751935315789",
+      "rate": "0.952696545439483",
+      "alerts": [
+        {
+          "labels": {
+            "alertname": "Food Ordering - High P95 Response Latency",
+            "grafana_folder": "Food Ordering",
+            "service": "food-ordering-backend",
+            "severity": "warning"
+          },
+          "annotations": {
+            "description": "P95 latency is 1.4227751935315789s while application API traffic rate is 0.952696545439483 req/s (minimum traffic gate >= 0.1 req/s).",
+            "summary": "95th percentile HTTP response latency exceeded 1 second for 2 consecutive minutes"
+          },
+          "state": "Alerting",
+          "activeAt": "2026-12-18T08:58:30Z",
+          "value": "1e+00"
+        }
+      ]
+    }
+  ]
+}

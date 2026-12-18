@@ -1,0 +1,7 @@
+id	name	price
+1	Margherita Pizza	249
+2	Veg Burger	129
+3	Pasta Alfredo	199
+id	order_id	total_amount	created_at
+2	FOOD-1797583768952	129	2026-12-18 08:49:28
+1	FOOD-1797583241010	249	2026-12-18 08:40:41
